@@ -1,0 +1,6 @@
+VCS is a tool helps developers to track and manage changes to source code 
+VCS is used :
+to undo mistakes 
+team collaboration
+branching and merging: add or try new features separately(branching) and combine them into main codebase(merging)
+distributed development :can work on around the world

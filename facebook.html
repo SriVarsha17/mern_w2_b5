@@ -1,0 +1,69 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Facebook‑style Login / Sign Up</title>
+  <style type="text/css">
+    body { background: #f0f2f5; font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    .container { width: 800px; margin: 50px auto; display: table; }
+    .left, .right { display: table-cell; vertical-align: top; padding: 20px; }
+    .left { width: 400px; }
+    .logo { font-size: 48px; color: #1877f2; font-weight: bold; margin-bottom: 20px; }
+    .login-form { background: #fff; padding: 20px; border-radius: 5px; width: 300px; }
+    .login-form input { width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box; }
+    .login-form input[type=submit] { background: #1877f2; color: #fff; border: none; cursor: pointer; }
+    .signup { background: #fff; padding: 20px; border-radius: 5px; margin-top: 20px; }
+    .signup input { width: 48%; padding: 10px; margin: 5px 1%; }
+    .signup input.full { width: 98%; }
+    .signup input[type=submit] { background: #42b72a; color: #fff; border: none; cursor: pointer; width: 100%; padding: 12px; margin-top: 10px; }
+    hr { margin: 15px 0; border: 1px solid #ddd; }
+    a { color: #1877f2; text-decoration: none; font-size: 12px; }
+    .footer { font-size: 12px; color: #606770; text-align: center; margin-top: 40px; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="left">
+    <span class="logo">facebook</span>
+    <p>Facebook helps you connect and share with the people in your life.</p>
+  </div>
+  <div class="right">
+    <!-- Login -->
+    <div class="login-form">
+      <form method="post" action="#">
+        <input type="text" name="email" placeholder="Email or phone number" />
+        <input type="password" name="pass" placeholder="Password" />
+        <input type="submit" value="Log In" />
+        <div style="text-align:right; margin-top:5px;">
+          <a href="#">Forgotten password?</a>
+        </div>
+      </form>
+    </div>
+    <!-- Sign Up -->
+    <div class="signup">
+      <h2>Create a new account</h2>
+      <p>It's quick and easy.</p>
+      <form method="post" action="#">
+        <input type="text" name="first_name" placeholder="First name" />
+        <input type="text" name="surname" placeholder="Surname" /><br />
+        <input class="full" type="text" name="email" placeholder="Mobile number or email" /><br />
+        <input class="full" type="password" name="new_pass" placeholder="New password" /><br />
+        <label>Birthday</label><br />
+        <select name="dob_day"><option>Day</option></select>
+        <select name="dob_month"><option>Month</option></select>
+        <select name="dob_year"><option>Year</option></select><br />
+        <label>Gender</label><br />
+        <input type="radio" name="sex" value="female" /> Female
+        <input type="radio" name="sex" value="male" /> Male<br />
+        <p>By clicking Create an account, you agree to our Terms, Data Policy and Cookie Policy.</p>
+        <input type="submit" value="Create an account" />
+      </form>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <p>English (UK) · हिन्दी · తెలుగు · español · français · português</p>
+  <p>© 2025 Facebook clone demo</p>
+</div>
+</body>
+</html>
